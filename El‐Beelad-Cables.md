@@ -23,8 +23,8 @@ The website serves as a digital platform for showcasing products and company inf
 
 ## Live Website
 
-[[Visit El-Beelad Cables](https://3lbeeldcable.infinityfreeapp.com/)](https://3lbeeldcable.infinityfreeapp.com/)
+[Visit El-Beelad Cables](https://3lbeeldcable.infinityfreeapp.com/)
 
 ## Source Code
 
-[[GitHub Repository](https://github.com/AbdullahAlwiAlshatry/El-Beeladcables)](https://github.com/AbdullahAlwiAlshatry/El-Beeladcables)
+[GitHub Repository](https://github.com/AbdullahAlwiAlshatry/El-Beeladcables)
